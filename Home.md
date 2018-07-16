@@ -1,24 +1,24 @@
 # SL CLI for Windows (Steam Locomotive)
 
-*sl.exe* is a highly advanced animation program for curing your bad habit of mistyping.
+**sl.exe** is a highly advanced animation program for curing your bad habit of mistyping.
 
-##Parameters:
+## Parameters:
 
-###-a
+### -a
 
 An accident is occurring. People cry for help.
 
 
-###-l
+### -l
 
 Little version.
 
-###-F
+### -F
 
 It flies like the galaxy express 999.
 
 
-###-c
+### -c
 
 C51 appears instead of D51.
 
